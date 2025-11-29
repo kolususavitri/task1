@@ -1,0 +1,40 @@
+
+.box {
+
+   background: linear-gradient( to right,wheat,white,skyblue);
+
+  width: 330px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 2px 3px 10px rgba(42, 26, 26, 0.1);
+  border: 2px solid white;
+  margin-left: 500px;
+}
+th{
+    background-color: skyblue;
+}
+button {
+  background-color: wheat;
+  color: black;
+  border: none;
+  padding: 10px;
+  width: 80%;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: 2px solid skyblue;
+  font-size: 25px;
+  cursor: pointer;
+  transition: 0.3s;}
+html{
+  background-color: #adc3ee;
+  background-color: bisque;
+    background:url('./ele1.jpg');
+    background-size: cover;
+}
+input, num1 {
+  width: 100%;
+  padding: 10px;
+  margin-top: 9px;
+ background: linear-gradient( to right,wheat,white,skyblue);
+  
+  transition: 0.3s;}
